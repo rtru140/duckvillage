@@ -60,6 +60,22 @@
       box-shadow: 0 4px 20px -8px rgba(0, 0, 0, 0.08);
     }
 
+    .top-bar-left {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      min-width: 0;
+    }
+
+    .top-bar-credit {
+      font-size: 0.7rem;
+      font-weight: 500;
+      color: #7a8a78;
+      white-space: nowrap;
+      letter-spacing: -0.01em;
+      opacity: 0.9;
+    }
+
     .top-bar-logo {
       font-size: 1rem;
       font-weight: 800;
@@ -77,6 +93,12 @@
       display: flex;
       align-items: center;
       gap: 10px;
+    }
+
+    @media (max-width: 480px) {
+      .top-bar-credit {
+        font-size: 0.62rem;
+      }
     }
 
     .top-bar-btn {
@@ -717,369 +739,12 @@
 <body>
   <!-- 상단 고정 -->
   <header class="top-bar">
-    <a class="top-bar-logo" href="#hero">🦆오리마을 🦆</a>
+    <div class="top-bar-left">
+      <span class="top-bar-credit">제작:치촉착키촉킼</span>
+      <a class="top-bar-logo" href="#hero">🦆오리마을 🦆</a>
+    </div>
     <div class="top-bar-actions">
       <a class="top-bar-btn youtube" href="https://www.youtube.com/@%EC%98%A4%EB%A6%AC%EB%A7%88%EC%9D%84-w1z/shorts" target="_blank" rel="noopener noreferrer">유튜브</a>
       <a class="top-bar-btn help" href="https://asked.kr/profile/eee777om?lang=ko" target="_blank" rel="noopener noreferrer">도움말</a>
     </div>
   </header>
-
-  <!-- 네비게이션 도트 -->
-  <nav class="nav-dots" aria-label="페이지 네비게이션">
-    <a href="#hero" class="active" title="히어로"></a>
-    <a href="#roles" title="역할"></a>
-    <a href="#admin" title="관리자"></a>
-    <a href="#emojis" title="이모지"></a>
-    <a href="#welcome" title="후기"></a>
-    <a href="#invite" title="초대"></a>
-  </nav>
-
-  <!-- 1. 히어로 -->
-  <section id="hero">
-    <div class="container">
-      <div class="hero-card">
-        <div class="hero-image-wrap" id="heroImageWrap">
-          <img src="server-banner.png" alt="오리마을 배너" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';" />
-          <div class="hero-placeholder" id="heroPlaceholder" style="display:none;">🦆</div>
-        </div>
-        <h1 class="hero-title">🦆오리마을🦆</h1>
-        <p class="hero-sub">따뜻하고 활기찬 오리들이 모인 Discord 서버</p>
-      </div>
-
-      <div class="server-intro">
-        <div class="intro-title">🦆 오리 마을 서버 소개</div>
-        <p>
-          따뜻하고 아기자기한 분위기의 커뮤니티 서버입니다. 💛<br />
-          하루의 피로를 풀고 오리들처럼 꽥꽥 수다를 떨며 편하게 이야기를 나눌 수 있어요.
-        </p>
-        <ul>
-          <li>💬 <strong>자유로운 대화</strong> — 일상, 고민, 잡담까지 편하게</li>
-          <li>🎮 <strong>함께 즐기는 게임</strong> — 다양한 게임을 같이 플레이하며 친목</li>
-          <li>🌸 <strong>따뜻한 분위기</strong> — 뉴비도 쉽게 적응하고 금방 친해질 수 있는 공간</li>
-          <li>🏠 서로를 응원하며 소소한 행복을 나누는 <strong>힐링 커뮤니티</strong></li>
-          <li>💛 귀여운 오리 감성으로 꾸며진 아늑한 서버 · 누구나 환영받는 포근한 쉼터</li>
-        </ul>
-        <p style="margin-top:12px; margin-bottom:0; font-size:0.9rem; color:#6b7280;">
-          오늘 하루도 고생한 여러분, 오리 마을에서 잠시 쉬어가세요 꽥~ ❤️
-        </p>
-      </div>
-    </div>
-    <div class="scroll-hint">
-      <span>스크롤해서 더 알아보기</span>
-      <span>↓</span>
-    </div>
-  </section>
-
-  <!-- 2. 역할 -->
-  <section id="roles">
-    <div class="container">
-      <div style="text-align:center">
-        <span class="section-badge">관리자 역할</span>
-        <h2 class="section-title">오리 마을의 관리자 역할</h2>
-        <p class="section-desc">각자 좋아하는 분야에서 활약할 수 있는 관리자 역할이 준비되어 있습니다.<br />역할 이름을 클릭하면 자세한 설명을 볼 수 있어요.</p>
-      </div>
-
-      <div class="roles-grid">
-        <!-- 디자인 오리 -->
-        <article class="role-card" style="--role-color: #ec4899;">
-          <button type="button" class="role-header" aria-expanded="false">
-            <span class="role-icon">🎨</span>
-            <span class="role-name">디자인 오리</span>
-            <span class="role-toggle">▼</span>
-          </button>
-          <div class="role-body">
-            <div class="role-desc">
-              <ul>
-                <li>역할 이름 및 역할 색상 꾸미기</li>
-                <li>서버 전용 이모지 + 스티커 제작</li>
-                <li>채널 프로필 및 서버 디자인 꾸미기</li>
-              </ul>
-            </div>
-          </div>
-        </article>
-
-        <!-- 홍보 오리 -->
-        <article class="role-card" style="--role-color: #f59e0b;">
-          <button type="button" class="role-header" aria-expanded="false">
-            <span class="role-icon">📢</span>
-            <span class="role-name">홍보 오리</span>
-            <span class="role-toggle">▼</span>
-          </button>
-          <div class="role-body">
-            <p class="role-desc">오리마을의 다양한 소식을 알리고, 서버 추천 활동과 서버 갱신, 이벤트 홍보 등을 담당합니다. 새로운 오리들이 찾아올 수 있도록 서버를 홍보하고, 활기차고 즐거운 서버 분위기를 만드는 역할입니다.</p>
-          </div>
-        </article>
-
-        <!-- 뉴비관리원 오리 -->
-        <article class="role-card" style="--role-color: #10b981;">
-          <button type="button" class="role-header" aria-expanded="false">
-            <span class="role-icon">🐣</span>
-            <span class="role-name">뉴비관리원 오리</span>
-            <span class="role-toggle">▼</span>
-          </button>
-          <div class="role-body">
-            <p class="role-desc">새로 들어온 뉴비들에게 알맞은 역할을 지급하고, 닉네임 변경을 안내하며, 따뜻하게 환영해 주는 역할입니다. 뉴비들이 오리마을에 잘 적응하고 편하게 활동할 수 있도록 도와주세요!</p>
-          </div>
-        </article>
-
-        <!-- 경찰 오리 -->
-        <article class="role-card" style="--role-color: #3b82f6;">
-          <button type="button" class="role-header" aria-expanded="false">
-            <span class="role-icon">👮</span>
-            <span class="role-name">경찰 오리</span>
-            <span class="role-toggle">▼</span>
-          </button>
-          <div class="role-body">
-            <div class="role-desc">
-              <ul>
-                <li>서버에 필요한 규칙을 제안하고 관리하기</li>
-                <li>규칙을 위반한 사람에게 경고를 주고, 필요시 추방 및 차단을 돕기</li>
-                <li>서버 내 문제 상황을 빠르게 발견하고 관리진에게 보고하기</li>
-                <li>이벤트나 행사가 열릴 때 적극적으로 진행을 돕기</li>
-                <li>오리마을의 질서와 안전한 분위기를 유지하기</li>
-              </ul>
-            </div>
-          </div>
-        </article>
-
-        <!-- 활동관리 오리 -->
-        <article class="role-card" style="--role-color: #14b8a6;">
-          <button type="button" class="role-header" aria-expanded="false">
-            <span class="role-icon">📋</span>
-            <span class="role-name">활동관리 오리</span>
-            <span class="role-toggle">▼</span>
-          </button>
-          <div class="role-body">
-            <p class="role-desc">서버 내 다양한 활동과 이벤트를 기획·운영하고, 멤버들의 참여를 독려합니다. 활동 기록을 정리하고, 활발한 분위기가 유지되도록 관리하는 역할입니다.</p>
-          </div>
-        </article>
-
-        <!-- 고민상담 오리 -->
-        <article class="role-card" style="--role-color: #8b5cf6;">
-          <button type="button" class="role-header" aria-expanded="false">
-            <span class="role-icon">💭</span>
-            <span class="role-name">고민상담 오리</span>
-            <span class="role-toggle">▼</span>
-          </button>
-          <div class="role-body">
-            <p class="role-desc">오리마을 여러분의 일상적인 고민을 들어 주고, 따뜻한 공감과 진심 어린 조언으로 마음의 짐을 덜 수 있도록 도와주는 역할입니다.</p>
-          </div>
-        </article>
-
-        <!-- 연애상담 오리 -->
-        <article class="role-card" style="--role-color: #ef4444;">
-          <button type="button" class="role-header" aria-expanded="false">
-            <span class="role-icon">💕</span>
-            <span class="role-name">연애상담 오리</span>
-            <span class="role-toggle">▼</span>
-          </button>
-          <div class="role-body">
-            <p class="role-desc">오리마을 여러분의 짝사랑, 썸, 연애 중 생기는 다양한 고민을 들어 주고, 따뜻한 공감과 진심 어린 조언으로 연애 고민을 해결할 수 있도록 도와주는 역할입니다.</p>
-          </div>
-        </article>
-
-        <!-- 타로 오리 -->
-        <article class="role-card" style="--role-color: #a855f7;">
-          <button type="button" class="role-header" aria-expanded="false">
-            <span class="role-icon">🔮</span>
-            <span class="role-name">타로 오리</span>
-            <span class="role-toggle">▼</span>
-          </button>
-          <div class="role-body">
-            <p class="role-desc">타로 카드를 활용해 오리마을 여러분의 연애, 인간관계, 일상적인 고민 등을 함께 살펴보고, 카드의 의미를 바탕으로 생각과 선택을 정리할 수 있도록 도와주는 역할입니다.</p>
-          </div>
-        </article>
-
-        <!-- 개발자 오리 -->
-        <article class="role-card" style="--role-color: #06b6d4;">
-          <button type="button" class="role-header" aria-expanded="false">
-            <span class="role-icon">💻</span>
-            <span class="role-name">개발자 오리</span>
-            <span class="role-toggle">▼</span>
-          </button>
-          <div class="role-body">
-            <p class="role-desc">프로그래밍과 코딩 기술을 활용하여 게임, 웹사이트, 디스코드 봇 등 다양한 프로그램을 개발하고, 오리마을에 필요한 기능을 구현하는 역할입니다.</p>
-          </div>
-        </article>
-
-        <!-- AI 개발자 오리 -->
-        <article class="role-card" style="--role-color: #6366f1;">
-          <button type="button" class="role-header" aria-expanded="false">
-            <span class="role-icon">🤖</span>
-            <span class="role-name">AI 개발자 오리</span>
-            <span class="role-toggle">▼</span>
-          </button>
-          <div class="role-body">
-            <p class="role-desc">AI 도구를 활용하여 게임, 웹사이트, 디스코드 봇 등 다양한 프로그램을 개발하는 역할입니다. AI에게 적절한 명령을 내리고, 생성된 코드를 확인하고 수정하며, 새로운 아이디어를 실제로 구현합니다.</p>
-          </div>
-        </article>
-      </div>
-    </div>
-  </section>
-
-  <!-- 관리자 기회 -->
-  <section id="admin">
-    <div class="container">
-      <div class="admin-card">
-        <div class="admin-emoji">🌟</div>
-        <h2 class="admin-title">열심히 하면 관리자가 될 수 있어요</h2>
-        <p class="admin-text">
-          오리 마을에서는 <span class="highlight">누구나</span> 기회를 얻습니다.<br />
-          서버에 꾸준히 기여하고, 역할을 성실히 수행하며,<br />
-          마을을 아끼는 마음을 보여주시면<br />
-          <span class="highlight">관리자 직급</span>으로 성장할 수 있어요.<br /><br />
-          노력하는 오리라면 누구든 환영합니다!
-        </p>
-      </div>
-    </div>
-  </section>
-
-  <!-- 이모지 갤러리 -->
-  <section id="emojis">
-    <div class="container">
-      <div style="text-align:center">
-        <span class="section-badge">서버 이모지</span>
-        <h2 class="section-title">오리 마을 전용 이모지</h2>
-        <p class="section-desc">서버에서 사용하는 귀여운 이모지들입니다.</p>
-      </div>
-      <div class="emoji-single-wrap" id="emojiSingle">
-        <img id="emojiImg" src="./emoji.png" alt="서버 이모지" />
-        <span class="emoji-placeholder" id="emojiFallback" style="display:none;">🦆</span>
-      </div>
-    </div>
-  </section>
-
-  <!-- 4. 환영 / 후기 -->
-  <section id="welcome">
-    <div class="container">
-      <div class="welcome-content">
-        <div class="welcome-emoji">
-          <span>🦆</span>
-          <span>💬</span>
-          <span>🦆</span>
-        </div>
-        <h2 class="welcome-title">멤버들이 직접 남긴 이야기</h2>
-        <p class="welcome-text">
-          실제로 활동 중인 오리들의 생생한 후기예요.<br />
-          들어오시면 친절한 인사와 함께 바로 어울릴 수 있답니다.
-        </p>
-
-        <div class="reviews">
-          <div class="review-card">
-            <div class="stars">★★★★★</div>
-            <p>“진짜 좋은 서버인데 조금 어지럽긴 하네요. 사람 많은 서버 좋아하시면 <strong>진짜진짜 강추</strong>합니다!”</p>
-            <div class="author">— 멤버 후기</div>
-          </div>
-
-          <div class="review-card">
-            <div class="stars">★★★★★</div>
-            <p>“다양한 직업이 있어서 좋고, 사람 많은 서버를 좋아하는 분께 추천해요. 들어와서 만나요!”</p>
-            <div class="author">— 멤버 후기</div>
-          </div>
-
-          <div class="review-card">
-            <div class="stars">★★★★★</div>
-            <p>“제가 장담하는데, 들어오시면 후회 안 하십니다. 연합으로 들어와 서버에 푹 빠져 관리자가 된 지금, 너무 좋은 서버라는 게 느껴져요. 대형 서버에 질리신 분, 화려함보다 아늑함을 원하시는 분께 추천드려요. ‘오리들의 마을’ 컨셉이 귀엽고 친숙해요.”</p>
-            <div class="author">— 관리자 후기</div>
-          </div>
-
-          <div class="review-card">
-            <div class="stars">★★★★★</div>
-            <p>“관리자가 착하고 정말 열심히 해요~ 사람들이 오면 항상 친절하게 인사해줘요. 재밌는 것도 많고, 귀여운 오리 이모지도 있어서 너무 행복해요!”</p>
-            <div class="author">— 멤버 후기</div>
-          </div>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <!-- 5. 초대 링크 -->
-  <section id="invite">
-    <div class="container">
-      <div class="invite-box">
-        <div class="invite-emoji">🦆</div>
-        <h2 class="invite-title">지금 바로 오리 마을로!</h2>
-        <p class="invite-text">따뜻한 오리들과 함께할 준비가 되셨나요?<br />아래 버튼을 눌러 서버에 참가하세요.</p>
-
-        <div class="invite-buttons">
-          <a class="invite-btn primary" href="https://discord.gg/gwSd9kr4n" target="_blank" rel="noopener noreferrer">
-            서버 참가하기
-          </a>
-          <a class="invite-btn youtube" href="https://www.youtube.com/@%EC%98%A4%EB%A6%AC%EB%A7%88%EC%9D%84-w1z/shorts" target="_blank" rel="noopener noreferrer">
-            공식 유튜브 채널
-          </a>
-        </div>
-      </div>
-      <p class="footer-note">© 오리 마을 · 따뜻한 디스코드 커뮤니티</p>
-    </div>
-  </section>
-
-  <script>
-    // 네비게이션 도트 활성화
-    const sections = document.querySelectorAll('section');
-    const dots = document.querySelectorAll('.nav-dots a');
-
-    function updateActiveDot() {
-      let current = 0;
-      sections.forEach((sec, i) => {
-        const rect = sec.getBoundingClientRect();
-        if (rect.top <= window.innerHeight * 0.4) {
-          current = i;
-        }
-      });
-      dots.forEach((d, i) => d.classList.toggle('active', i === current));
-    }
-
-    window.addEventListener('scroll', updateActiveDot, { passive: true });
-    updateActiveDot();
-
-    // 이모지 이미지 로드 (여러 파일명 시도)
-    (function () {
-      var img = document.getElementById('emojiImg');
-      var fallback = document.getElementById('emojiFallback');
-      if (!img) return;
-      var names = [
-        './emoji.png', 'emoji.png', './emoji.PNG', 'emoji.PNG',
-        './emoji.jpg', 'emoji.jpg', './emojis.png', 'emojis.png',
-        './Emoji.png', 'Emoji.png'
-      ];
-      var i = 0;
-      function tryNext() {
-        if (i >= names.length) {
-          img.style.display = 'none';
-          if (fallback) fallback.style.display = 'inline';
-          return;
-        }
-        img.onerror = function () { i++; tryNext(); };
-        img.onload = function () {
-          img.style.display = 'block';
-          if (fallback) fallback.style.display = 'none';
-        };
-        img.src = names[i];
-      }
-      // 첫 src 실패 시 다음 시도
-      img.onerror = function () { i = 1; tryNext(); };
-    })();
-
-    // 역할 카드 아코디언 (이름 클릭 시 설명 펼침)
-    document.querySelectorAll('.role-header').forEach(function (btn) {
-      btn.addEventListener('click', function () {
-        const card = btn.closest('.role-card');
-        const isOpen = card.classList.contains('open');
-
-        // 다른 카드 닫기 (한 번에 하나만 열리게)
-        document.querySelectorAll('.role-card.open').forEach(function (c) {
-          c.classList.remove('open');
-          const h = c.querySelector('.role-header');
-          if (h) h.setAttribute('aria-expanded', 'false');
-        });
-
-        if (!isOpen) {
-          card.classList.add('open');
-          btn.setAttribute('aria-expanded', 'true');
-        }
-      });
-    });
-  </script>
-</body>
-</html>
